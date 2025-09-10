@@ -24,7 +24,7 @@ export default function Projects() {
   return (
     <div>
       {/* Section One */}
-      <section className="bg-[#0c0b10] text-white py-10 px-6 relative">
+      <section className="bg-[#0c0b10] text-white py-16 px-6 relative">
         {/* Heading */}
         <motion.div
           className="text-center mb-12"
@@ -114,7 +114,7 @@ export default function Projects() {
       </section>
 
       {/* Section Two */}
-      <main className="bg-[#0a0911] min-h-screen flex flex-col items-center justify-center px-6  space-y-20">
+      <main className="bg-[#0a0911]  flex flex-col items-center justify-center px-6 mb-0 space-y-20">
         {/* Top Box */}
         <motion.div
           ref={ref4}
